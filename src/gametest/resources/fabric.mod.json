@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "arcane_staff_tests",
+  "version": "1.1.1",
+  "name": "Arcane Staff integration tests",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-gametest": ["io.github.arcanestaff.StaffGameTests"],
+    "fabric-client-gametest": ["io.github.arcanestaff.StaffClientGameTest"]
+  },
+  "depends": { "arcane_staff": "*" }
+}

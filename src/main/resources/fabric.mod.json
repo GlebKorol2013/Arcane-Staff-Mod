@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "arcane_staff",
+  "version": "${version}",
+  "name": "Arcane Staff: Three Schools",
+  "description": "Find a Magical Jade Stone in structure chests and craft a staff of lightning, fire and summoned companions.",
+  "license": "MIT",
+  "icon": "assets/arcane_staff/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["io.github.arcanestaff.ArcaneStaff"],
+    "client": ["io.github.arcanestaff.client.ArcaneStaffClient"]
+  },
+  "mixins": [{ "config": "arcane_staff.client.mixins.json", "environment": "client" }],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "fabric-api": ">=0.166.2+26.3",
+    "minecraft": "26.3",
+    "java": ">=25"
+  }
+}

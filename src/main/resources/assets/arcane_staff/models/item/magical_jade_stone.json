@@ -1,0 +1,4 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": { "layer0": "arcane_staff:item/magical_jade_stone" }
+}
